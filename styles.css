@@ -218,6 +218,20 @@ body {
     line-height: 1.6;
 }
 
+/* Gradient Text */
+.gradient-text {
+    font-size: clamp(24px, 4vw, 42px);
+    font-weight: 400;
+    background: linear-gradient(90deg, #1e40af 0%, #3b82f6 50%, #0ea5e9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 40px;
+    max-width: 900px;
+    line-height: 1.4;
+    text-align: center;
+}
+
 /* ===========================
    Hero Buttons
    =========================== */
