@@ -40,3 +40,46 @@ Busca videos relacionados con:
 - Coaching empresarial
 - Reuniones de negocios
 - Personas colaborando
+
+---
+
+## Imágenes de Cards (Sección de Servicios)
+
+Coloca las siguientes imágenes en este directorio:
+
+### Imágenes Requeridas:
+
+1. **coaching.jpg** - Imagen para la card de Coaching
+   - Persona presentando o coach hablando
+   - Resolución recomendada: 800x1200px (vertical)
+   - Formato: JPG
+
+2. **facilitacion.jpg** - Imagen para la card de Facilitación
+   - Actividades de team building o facilitación grupal
+   - Resolución recomendada: 800x1200px (vertical)
+   - Formato: JPG
+
+3. **formacion.jpg** - Imagen para la card de Formación
+   - Persona enseñando o formando equipos
+   - Resolución recomendada: 800x1200px (vertical)
+   - Formato: JPG
+
+### Especificaciones Recomendadas:
+
+- **Formato**: JPG o WebP
+- **Resolución**: 800x1200px (proporción 2:3)
+- **Peso**: < 500KB por imagen (optimizado para web)
+- **Orientación**: Vertical (portrait)
+- **Calidad**: Alta calidad pero optimizada
+
+### Bancos de Imágenes Gratuitas:
+
+- **Unsplash** (https://unsplash.com/)
+- **Pexels** (https://www.pexels.com/)
+- **Pixabay** (https://pixabay.com/)
+
+### Palabras Clave para Búsqueda:
+
+- **Coaching**: "business coach", "leadership", "mentor", "speaker"
+- **Facilitación**: "team building", "workshop", "facilitation", "group activity"
+- **Formación**: "training", "corporate training", "presentation", "teaching"
